@@ -14,3 +14,4 @@ The game takes place in three areas; Your house, the street and neighbor's house
 * Talk
 * Drop
 * Use
+* Inventory
